@@ -1,0 +1,128 @@
+dolun License
+Version 1.0, December 2026
+
+Copyright (C) 2026 Dogukan Sahil. All rights reserved.
+Contact: dolun-org@proton.me
+
+In short: dolun is free of charge for everyone, at home, at school and at work.
+You may pass it on as it is, free of charge. Its source code is not published, and
+dolun's own part may not be sold, used to earn money by setting it up for others,
+or given out in a changed form. Software by others that comes with dolun keeps its
+own license, and this one takes nothing away from it. This paragraph is a summary;
+what follows is the license.
+
+
+1. What this license covers
+
+"dolun" here means what its author made: the programs "dolun" and "dolun-init",
+with their screens, desktop and browser page, the texts, artwork and
+wallpapers in them, dolun's own texts in the catalog, and its documentation.
+
+"We" and "us" mean the copyright holder named above. "You" means the person or
+organization that uses dolun.
+
+
+2. Software by others
+
+A dolun image also holds software by others, and dolun downloads more when you
+choose it: among them the Linux kernel, the GNU C Library, BusyBox, OpenSSH,
+OpenSSL, GRUB, e2fsprogs, llama.cpp, NVIDIA's driver and CUDA, and AI models.
+Each of them comes to you under its own license, not under this one.
+THIRD_PARTY_NOTICES.md and the folder "licenses" of the image say which.
+
+Nothing in this license limits a right that such a license gives you in that
+software, or adds a condition to it. Where the two disagree about that software,
+its own license decides. This holds for data of others in dolun's catalog too.
+
+A file that names another license in itself is under that license.
+
+
+3. What you may do
+
+You may, free of charge:
+
+a) install and run dolun for any purpose, also commercial, on as many machines
+   as you like;
+b) make copies of a dolun image, update or component that we published, and give
+   them to others, if you change nothing, leave every notice and license in
+   place, and ask no money for it;
+c) change dolun for your own use, and take it apart as far as section 5 says;
+d) show dolun in pictures, videos, articles, lessons and reviews.
+
+The conditions in b), and those of section 4, are about dolun's own work. The
+components are software by others, and so is much of an image: you may use,
+change and give out that software as its own license allows (section 2).
+
+What you make with dolun is yours. We claim no rights in your questions, your
+files or the answers of the models you run.
+
+If dolun helped with an article, a thesis or another work that you publish, we ask
+you kindly to cite it, for example:
+
+    dolun, version 27.0 (2027). https://dolun.org
+
+This is a request and not a condition: your permissions do not depend on it.
+
+
+4. What you may not do
+
+Without our written permission you may not:
+
+a) sell, rent out or license dolun, or ask money for a copy of it or for access
+   to it;
+b) ask others for money for installing dolun, setting it up or looking after it,
+   or sell a machine with dolun on it. Work of this kind that people do for their
+   own employer, on its own machines, is not meant;
+c) give out or publish dolun in a changed form, or parts of it on their own or
+   inside another product;
+d) translate the programs back into source code, or take them apart, except as
+   section 5 says;
+e) remove or change a notice of copyright or a license;
+f) give out something else under the name "dolun" or with its logo, or something
+   that looks as if it came from us.
+
+
+5. What stays allowed
+
+dolun uses libraries under the GNU Lesser General Public License, such as the GNU
+C Library and libxcrypt. As that license asks, you may modify dolun for your own
+use, and reverse engineer it to debug such modifications.
+
+You may also do whatever the law where you live allows in spite of a license,
+such as studying a program to make other software work with it. Looking for
+security flaws in your own copy, and telling us about them, is welcome.
+
+
+6. How long this lasts
+
+The permissions in section 3 have no end for the version that you received. We
+cannot take them back while you keep to this license. Later versions may come
+under other terms.
+
+If you break this license, your permissions end. They return if you put it right
+within 30 days after you learn of it. Those who received dolun from you keep
+their permissions as long as they keep to this license.
+
+
+7. No warranty
+
+As far as the law allows, dolun comes as it is, without any warranty, express or
+implied, such as that it is fit for a particular purpose, free of errors, or free
+of the rights of others. Installing dolun erases the disk that you choose. Models
+make mistakes: check what matters. dolun is not a medical device.
+
+
+8. Liability
+
+As far as the law allows, we are not liable for any damage that comes from dolun
+or from its use, such as lost data, lost profit or damaged hardware, even if we
+were told that it could happen. Nothing here limits a liability that the law does
+not let us limit, or takes away the rights you have as a consumer.
+
+
+9. The rest
+
+If a part of this license is not valid, the rest stays valid. If we do not insist
+on a right at once, we do not give it up. All rights that this license does not
+give you stay with us. The laws of the Republic of Türkiye apply, unless the law
+where you live gives you, as a consumer, others that cannot be waived.

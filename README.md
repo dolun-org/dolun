@@ -30,6 +30,9 @@ stay on that machine. It is free of charge, at home, at school and at work.
   NCBI, UniProt and others, which a model can search and read.
 - **Where you are.** On the machine's own screen, over SSH, in the browser of another computer,
   or on a small desktop. Your own programs use the standard chat completions API.
+- **A desktop of its own.** Windows, menu, text editor, PDF viewer, terminal and a simple
+  browser, written from scratch in C. No GNOME or KDE underneath and no ready-made browser
+  engine, and it takes no graphics memory from the model. An experiment, off until you turn it on.
 - **No telemetry.** No account, and nothing about you is sent to us or to anyone.
 - **Updates in place**, signed, and taken back by themselves if they do not come up.
 
@@ -122,7 +125,7 @@ For security flaws see [SECURITY.md](SECURITY.md).
 If dolun helped with an article, a thesis or another work, we would be glad if you cite it. You
 do not have to.
 
-> dolun, version 27.0 (2027). https://dolun.org
+> dolun, version 27.0 (2026). https://dolun.org
 
 ## License
 

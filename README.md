@@ -10,7 +10,7 @@
 </p>
 
 dolun is a whole operating system for one job: running language models on your own PC, made
-with the life sciences in mind. Write one image of about 31 MB to a USB stick, start the PC
+with the life sciences in mind. Write one image of about 30 MB to a USB stick, start the PC
 from it, and install dolun on a disk of its own. Your questions, your files and the answers
 stay on that machine. It is free of charge, at home, at school and at work.
 
